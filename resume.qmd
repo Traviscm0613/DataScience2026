@@ -1,89 +1,103 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Carter Travis's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Carter Travis
+
+Hardworking student with experience in customer service, team leadership, community service, and maintenance.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:Traviscm0613@gmail.com">Traviscm0613@gmail.com</a>
+| <a href="tel:17202271727">(720) 227-1727</a>
+| Castle Rock, Colorado
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Student at Brigham Young University-Idaho seeking opportunities to contribute through hard work, teamwork, customer service, and strong organizational skills.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Customer service, communication, team leadership, technical problem-solving, flexibility, and strong work ethic.
 
+### Skills
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Fluent in Spanish, critical thinking, organization, teamwork, problem resolution, and adaptability.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`August 2019 - May 2023`  
+__Castle View High School, Castle Rock, CO__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
+`September 2025 - present`  
+__Brigham Young University-Idaho__
 
 ## Awards
 
-`2012`
-President, *Royal Society*, London, UK
+National Honor Society
 
-Associate, *French Academy of Science*, Paris, France
+Tri-M Music Honor Society
 
+Lettered in Band three times
 
+Lettered in Academics
 
-## Publications
+The John Bell Youth Leadership Award, Aspen Affect
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+## Experience
 
-### Journals
+### Volunteer Missionary
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+`July 2023 - June 2025`  
+__The Church of Jesus Christ of Latter-day Saints, Costa Rica__
 
-`1669`
-Lectiones opticæ.
+- Served in a multicultural environment requiring adaptability and strong communication.
+- Participated in community service projects.
+- Demonstrated discipline, teamwork, reliability, and organizational skills.
 
-etc. etc. etc.
+### Team Member
 
-### Patents
+`December 2022 - July 2023`  
+__Berry Blendz, Castle Rock, CO__
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Assisted with opening and closing procedures.
+- Provided friendly and efficient customer service.
+- Maintained a clean and organized work environment.
+- Collaborated with team members during busy shifts.
 
+### Team Member
+
+`June 2021 - August 2022`  
+__Meadows Express Car Wash, Castle Rock, CO__
+
+- Developed technical and problem-solving skills while operating and maintaining equipment.
+- Assisted customers and addressed questions professionally.
+- Followed safety procedures and maintained facility cleanliness.
+
+### Trail Maintenance Team Leader
+
+`May 2020 - August 2020`  
+__Aspen Affect, Castle Rock, CO__
+
+- Led a team in maintaining and grooming horse trails throughout the Bell Mountain community.
+- Communicated with customers and community members to ensure their needs were met.
+- Ensured work was completed thoroughly and efficiently.
+
+### Trail Maintenance Team Member
+
+`May 2019 - August 2019`  
+__Aspen Affect, Castle Rock, CO__
+
+- Worked with a team to maintain and groom horse trails.
+- Communicated respectfully with customers and community members.
+- Demonstrated dependability, teamwork, and attention to detail.
 
 ## Occupation
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
+`September 2025 - present`  
+__Student__, Brigham Young University-Idaho
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
